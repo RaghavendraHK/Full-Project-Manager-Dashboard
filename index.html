@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Project Manager Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>📊 Project Manager Dashboard</h1>
+    </header>
+
+    <section class="dashboard">
+        <div class="card">
+            <h3>Total Projects</h3>
+            <p id="totalProjects">0</p>
+        </div>
+        <div class="card">
+            <h3>Total Tasks</h3>
+            <p id="totalTasks">0</p>
+        </div>
+        <div class="card">
+            <h3>Completed Tasks</h3>
+            <p id="completedTasks">0</p>
+        </div>
+    </section>
+
+    <section class="project-section">
+        <h2>Create Project</h2>
+        <input type="text" id="projectName" placeholder="Project Name">
+        <button onclick="addProject()">Add Project</button>
+    </section>
+
+    <section id="projectList"></section>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
